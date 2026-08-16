@@ -10,11 +10,11 @@ With 8+ years of experience across data analytics, business intelligence, operat
 
 SQL • Power BI • Excel • Google Workspace • Tableau
 Data Visualization & Business Intelligence
-Data Analysis & Reporting
-Process Improvement & Automation
-Data Management & Integration
-Business & Requirements Analysis
-KPI Development & Performance Analytics
+• Data Analysis & Reporting
+• Process Improvement & Automation
+• Data Management & Integration
+• Business & Requirements Analysis
+• KPI Development & Performance Analytics
 
 💡 What I enjoy: Finding patterns, solving problems, automating the repetitive stuff, and building dashboards that people actually want to use.
 
